@@ -1,0 +1,33 @@
+# Welcome to the RoboCop wiki!
+
+This is our RoboCop control handbook. Your guide for controling your own robotic hand.
+
+### What is this?
+The documentation for all technicals aspects of the robitc hand project. It was created as a result of the ZSWIE 2020 semester summer project.
+
+### Aha?
+Our goal was controlling a robotic hand via custom gui. The mechanical part of the hand already existed. It was the result of [another project](LINK). We exchanged the custom controller board with a raspberry pi and created a whole new interface.  
+TODO: Video  
+
+### How?
+We split the work in three different parts.  
+ - Controlling the servoes inside the arm 
+ - Creating a gougous gui
+ - Connect them together  
+
+All three of them work together to make the final result possible. The servoes inside the arm recieve a voltage provided via a raspberry pi. The raspberry pi is reciving its signal on a locally hosted node-red server. Those signals get set by the gui. But lets take these steps slowly. First we
+
+# Start up the hand
+Connect the raspberry pi to its power supply. It will start up its OS and lauch the node-red server. Now it is ready to be connected to. If you just want to move some fingers and fast, you will need a screen connected to the raspberry pi. Open a browser and navigate to [128.0.0.1:1800/ui](128.0.0.1:1800/ui). Here you can find sliders for each of fingers extends. Attach the hands servos to their power supply and watch some fingers wiggle. Congratulations on your success if this is all you ever wanted. If you want to be able to control the hand through our custom extended gui, there are a few more things to to. If you are running it the first time, that is.
+First we connect the raspberry pi to the same local area network as our controler will connect to. The second thing is to acquire the local network ip of the raspberry pi. If you want to know how, have a look [here]()
+
+# Start up the gui
+To start the gui is a bit more exciting. Especially for the first time. 
+??? Python stuffs, please add (requirements, start command)
+??? configure ip, please add
+Now you should be able to move the fingers, as well as performe and define functions in the gui. Very cool. You want more?
+
+# Start extending the project
+If you want to extend the system, you first have to understand it. There are a few things we need to go through. Lets start with the raspberr pi. It is running a local node-red server. You can learn more about this [here](). For changing the servers base values , like the port used, please refer to the node-red documentation. To run the node-red server run `node-red start` in your terminal. This should usually be done automatically at startup. Once the server is running, you can use a browser to change its behaviour. Navigate to [128.0.0.1:1880/]. Here you can find our two flows. There is a backup [in this repository](). To use it, follow [this]() guide.
+One flow manages the local online debugging interface. The other one is our api implementation. The api consist mainly of a function node. To get into it, some JavaScript knowedge is required. Furthermore you should have a look at the node-red flow system and the message object passed between them.  
+Next we will have a look at the python api_wrapper package. You can find it [here]() It creates HTTP requests for the fingers as needed. If you want to create a new ui, you can still use this package for your convenience.
