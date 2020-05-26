@@ -9,6 +9,19 @@ The documentation for all technicals aspects of the robitc hand project. It was 
 Our goal was controlling a robotic hand via custom gui. The mechanical part of the hand already existed. It was the result of [another project](LINK). We exchanged the custom controller board with a raspberry pi and created a whole new interface.  
 TODO: Video  
 
+### Cool! Can I have that as well?
+Of course. And really easy as well. But let us start at the beginning.
+#### Giving life to the brain of the arm
+Plug in the raspberry pi. It is that simple. It will take some time to fully come alive, so feel free to grab a coffe. The next thing we do is opening the gui. You can even find it in this repository. Simply run the [ADD-SHORTCUT](Create_shortcut_in_repositories_main_directory_for_each_operating_system). If it is your first time, it should now look like this:
+[IMAGE](image)  
+Here you should enter the local ip of the brain. To find out how to find it, please have a look [here](LINK). The default port used is 1880. If you have not yet messed with the project, You do not need to change it. Otherwise you probably know which port you set it to. The one that the raspberry pi's local node-red server is running on. Oh you want to change it? [No problem](LINK).
+Once you save the configuration, it will open the main ui. You will be greeted with this screen:
+[IMAGE](image)  
+Pretty cool, right? Now you can start moving fingers and making gestures.
+#### But nothing is moving
+In this case, you still need to bring life to the actual arm itself. 
+
+
 ### How?
 We split the work in three different parts.  
  - Controlling the servoes inside the arm 
