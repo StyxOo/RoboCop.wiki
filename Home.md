@@ -19,8 +19,31 @@ Once you save the configuration, it will open the main ui. You will be greeted w
 [IMAGE](image)  
 Pretty cool, right? Now you can start moving fingers and making gestures.
 #### But nothing is moving
-In this case, you still need to bring life to the actual arm itself. 
+In this case, you still need to bring life to the actual arm itself. Simply connect the power supply. In our case, this means attaching a 7.4V 1500mA power supply. If this info does not help you, please ask someone familiar with electronics. In our case it now looks like this:
+[IMAGE](LINK)
+Once this is done, we are good to go. Move fingers as you please, save current finger extensions with names
 
+#### So. Many. Questions...
+What even is this?  
+Am I even connected to same local area network?  
+What is my raspberry pis ip?  
+Why is the UI not starting?  
+I plugged everything in but nothing is happening..?  
+How is it working?  
+Can I change things?  
+
+
+### What even is this?
+This is a university summer semester project. We where given a mechanical arm, which can move it's fingers. Once we get the servoes inside working. So we connected a raspberry pi, created a small api using node-red, and made a beautifully simple ui.
+
+### Am I even connected to the same local area network?
+I can not really help you with that one. But have a look [here](LINK).
+
+### What is my raspberry pis ip?  
+This is something you need to find out yourself. Luckily other smart people have already created a lot of guids for exactly this topic. Have a look at [this one](LINK) for example.
+
+### Why is the UI not starting?
+The UI is created in [python3](LINK) using the [kivy package](LINK). Make sure you have those installed first.
 
 ### How?
 We split the work in three different parts.  
