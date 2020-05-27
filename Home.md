@@ -24,12 +24,12 @@ In this case, you still need to bring life to the actual arm itself. Simply conn
 Once this is done, we are good to go. Move fingers as you please, save current finger extensions with names
 
 #### So. Many. Questions...
-[What even is this?](what-even-is-this)  
-Am I even connected to same local area network?  
-What is my raspberry pis ip?  
-Why is the UI not starting?   
-How is all this working?  
-Can I change things?  
+[What even is this?](#what-even-is-this)  
+[Am I even connected to same local area network?](#am-i-even-connected-to-the-same-local-area-network)  
+[What is my raspberry pis ip?](#what-is-my-raspberry-pis-id)  
+[Why is the UI not starting?](#why-is-the-ui-not-starting)   
+[How is all this working?](#how-is-all-of-this-working)  
+[Can I change things?](#can-i-change-things)  
 
 
 ### What even is this?
@@ -56,3 +56,6 @@ The api package is created as a wrapper for the possible HTTP requests. It takes
 #### Node-RED
 Node-RED runs as a locally hosted server on the raspberry pi. It launches itself on startup. By default it listens to port 1880. This can be changed as needed. Refer to the NODE-RED documentation for this. There are two flows definded in Node-RED. They is a backup for both of them in the node-red subdirectory. The API flow listens for incoming http requests and, if the parameters match, converts them to pwn signals. this is achived with a function node. A backup for the function run inside this node can be found in the node_red_function.js.
 The Debug flow renders a webpage with sliders for the fingers as well. This can be used to quickly test the hands inner workings. For example if you wnat to change servoes. It is also good for finding maximum and minimum values for the pwn signal to not stress the motors too much. In the node-red function, these values can be set individually for each finger. It is advised to only ever have one flow active to not have conflicting signals.
+
+### Can I change things?
+Of course. Everything we use to make this work can be found in this git. and therfore you can change anything you like. Have fun :)
